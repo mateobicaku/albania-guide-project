@@ -1,0 +1,4 @@
+node_modules
+client/dist
+# server/data (database) and server/uploads (photos) are included on purpose,
+# so the online version always starts with all content and photos.

@@ -1,0 +1,166 @@
+{
+  "tirana": {
+    "tagline": "Kryeqyteti",
+    "region": "Qendër",
+    "summary": "Kryeqyteti dhe qyteti më i madh i Shqipërisë, me fasada shumëngjyrëshe, sheshe plot jetë, një kafene në çdo cep dhe një mal pranë derës.",
+    "history": "E themeluar në vitin 1614 nga Sulejman Pashë Bargjini, Tirana ishte një qytet i vogël osman deri në vitin 1920, kur Kongresi i Lushnjës e zgjodhi si kryeqytet. Ajo u rrit shpejt gjatë shekullit XX dhe që nga vitet 1990 i ka kthyer pallatet gri të komunizmit në një nga qytetet më shumëngjyrëshe të Evropës.",
+    "culture": "Tirana jeton me kafe. Mëngjeset nisin në kafene, mbrëmjet vazhdojnë në baret dhe restorantet e Bllokut. Dikur një zonë e mbyllur për elitën komuniste, sot është lagjja më e gjallë e qytetit. Arti bashkëkohor, festivalet dhe jeta në rrugë e bëjnë atë zemrën energjike të vendit.",
+    "bestTime": "Prill deri në qershor dhe shtator deri në tetor: ngrohtë, me diell dhe ideale për ta eksploruar në këmbë.",
+    "dayMorning": "Nisni te Sheshi Skënderbej, pastaj vizitoni Xhaminë e Et'hem Beut dhe ngjituni në Kullën e Sahatit.",
+    "dayLunch": "Shijoni gatime tradicionale në Pazarin e Ri të rinovuar.",
+    "dayAfternoon": "Zbrisni nën tokë në Bunk'Art 2, pastaj merrni teleferikun Dajti Ekspres për pamje mbi qytet.",
+    "dayEvening": "Shëtisni rreth liqenit të Parkut të Madh dhe përfundoni me darkë në Bllok.",
+    "foods": ["Byrek", "Tavë kosi", "Fërgesë", "Qofte", "Trileçe"],
+    "attractions": [
+      { "name": "Sheshi Skënderbej", "description": "Sheshi i madh qendror, i rrethuar nga muze, Opera dhe statuja e heroit kombëtar." },
+      { "name": "Xhamia e Et'hem Beut", "description": "Xhami e ndërtuar mes viteve 1789 dhe 1823, e njohur për afresket e saj." },
+      { "name": "Bunk'Art 2", "description": "Një bunker i Luftës së Ftohtë, sot muze për policinë sekrete të kohës komuniste." },
+      { "name": "Pazari i Ri", "description": "Pazari shumëngjyrësh me prodhime të freskëta, kafene dhe restorante." },
+      { "name": "Piramida e Tiranës", "description": "Ish-monument komunist, rilindur si qendër teknologjike për të rinjtë, ku mund të ngjiteni." },
+      { "name": "Blloku", "description": "Dikur i ndaluar për qytetarët e thjeshtë, sot plot bare dhe kafene." },
+      { "name": "Mali i Dajtit", "description": "Arrihet me teleferik, me shtigje në pyll dhe pamje panoramike." }
+    ]
+  },
+  "berat": {
+    "tagline": "Qyteti i një mbi një dritareve",
+    "region": "Qendër",
+    "summary": "Shtëpi të bardha osmane të ngjitura njëra mbi tjetrën përgjatë lumit Osum, me dritare që vështrojnë luginën si një mijë sy.",
+    "history": "Berati është i banuar prej më shumë se 2400 vitesh. Kalaja e tij është një nga të paktat në botë ku njerëzit ende jetojnë brenda mureve. Kishat bizantine dhe xhamitë osmane qëndrojnë krah për krah, dhe në vitin 2008 qendra historike u bë pjesë e Trashëgimisë Botërore të UNESCO-s.",
+    "culture": "Lagjet Mangalem dhe Gorica qëndrojnë përballë njëra-tjetrës mbi lumë, të lidhura nga një urë e vjetër. Jeta këtu rrjedh qetë: fqinjët bisedojnë para derës dhe familjet jetojnë ende në shtëpi që i kanë trashëguar brez pas brezi.",
+    "bestTime": "Pranverë dhe vjeshtë, kur kodrat janë të gjelbra dhe rrugicat me kalldrëm janë të freskëta për t'u ngjitur.",
+    "dayMorning": "Ngjituni në Kalanë e Beratit dhe eksploroni lagjen e banuar brenda mureve.",
+    "dayLunch": "Provoni ushqim shtëpie në një restorant në një shtëpi tradicionale në Mangalem.",
+    "dayAfternoon": "Shihni ikonat e shekullit XVI në Muzeun Onufri, pastaj kaloni Urën e Goricës.",
+    "dayEvening": "Shikoni si ndizen dritaret e Mangalemit nga shëtitorja buzë lumit.",
+    "foods": ["Pulë me përshesh", "Byrek", "Gliko", "Djathëra vendi", "Verë Berati"],
+    "attractions": [
+      { "name": "Kalaja e Beratit", "description": "Një kështjellë në kodër ku njerëzit ende jetojnë, plot kisha dhe pamje." },
+      { "name": "Mangalemi", "description": "Lagjja e famshme me shtëpi të bardha dhe rreshta dritaresh." },
+      { "name": "Gorica", "description": "Lagjja më e qetë në anën tjetër të lumit." },
+      { "name": "Ura e Goricës", "description": "Ura historike që lidh dy lagjet e vjetra." },
+      { "name": "Muzeu Onufri", "description": "Ikona nga Onufri, mjeshtri i pikturës së shekullit XVI." },
+      { "name": "Kanioni i Osumit", "description": "Një kanion mbresëlënës në juglindje të qytetit, ideal për rafting." }
+    ]
+  },
+  "gjirokaster": {
+    "tagline": "Qyteti i Gurtë",
+    "region": "Jug",
+    "summary": "Rrugë të pjerrëta me kalldrëm, çati prej guri gri dhe një kala madhështore mbi luginën e Drinosit.",
+    "history": "Gjirokastra u rrit rreth kalasë së saj, një nga më të mëdhatë në Ballkan. Shtëpitë-kulla të periudhës osmane janë ruajtur aq mirë sa qyteti u bë pjesë e Trashëgimisë Botërore të UNESCO-s në vitin 2005. Këtu ka lindur shkrimtari Ismail Kadare, i cili e përshkroi qytetin në romanin 'Kronikë në gur'.",
+    "culture": "Gjithçka këtu është prej guri: rrugët, muret dhe çatitë. Kalaja pret Festivalin Folklorik Kombëtar, ku bashkohen iso-polifonia (gjithashtu në listën e UNESCO-s) dhe vallet tradicionale nga e gjithë Shqipëria.",
+    "bestTime": "Prill deri në qershor dhe shtator deri në tetor. Pasditet e verës mund të jenë shumë të nxehta në rrugët e pjerrëta.",
+    "dayMorning": "Eksploroni Kalanë e Gjirokastrës dhe muzeun e armëve.",
+    "dayLunch": "Shijoni qifqi dhe specialitete të tjera vendase në Pazarin e Vjetër.",
+    "dayAfternoon": "Vizitoni Shtëpinë e Skëndulëve dhe Shtëpinë e Zekatëve për të parë si jetonin familjet e pasura.",
+    "dayEvening": "Zbrisni nëpër pazar ndërsa rrugët prej guri shkëlqejnë në perëndim të diellit.",
+    "foods": ["Qifqi", "Pasha qofte", "Shapkat", "Byrek", "Gliko"],
+    "attractions": [
+      { "name": "Kalaja e Gjirokastrës", "description": "Një kala e madhe me kullë sahati, tunele dhe muze lufte." },
+      { "name": "Pazari i Vjetër", "description": "Rrugë prej guri me dyqane zejtarie dhe restorante të vogla." },
+      { "name": "Shtëpia e Skëndulëve", "description": "Shtëpi familjare e periudhës osmane, e ruajtur bukur dhe ende në pronësi të familjes Skënduli." },
+      { "name": "Shtëpia e Zekatëve", "description": "Një shtëpi-kullë madhështore trekatëshe me pamje mbi luginë." },
+      { "name": "Tuneli i Luftës së Ftohtë", "description": "Një bunker sekret i kohës komuniste i gërryer nën qytet." }
+    ]
+  },
+  "shkoder": {
+    "tagline": "Porta e Alpeve",
+    "region": "Veri",
+    "summary": "Një qytet historik verior mes liqenit më të madh të Ballkanit dhe Alpeve Shqiptare.",
+    "history": "Shkodra është një nga qytetet më të vjetra të rajonit. Kalaja e Rozafës, mbi një kodër shkëmbore, ka parë ilirë, venedikas dhe osmanë. Legjenda tregon për Rozafën, gruan që u murosë në kala që ajo të qëndronte përgjithmonë.",
+    "culture": "Shkodra është qyteti i biçikletave, i fotografisë dhe i arteve. Muzeu Marubi ruan arkivin më të vjetër fotografik të vendit, ndërsa rruga këmbësore Kolë Idromeno është plot ndërtesa shumëngjyrëshe dhe kafene.",
+    "bestTime": "Maj deri në tetor, sidomos nëse doni të vazhdoni drejt Thethit ose Valbonës në Alpe.",
+    "dayMorning": "Ngjituni në Kalanë e Rozafës për pamje mbi liqenin dhe tre lumenjtë.",
+    "dayLunch": "Provoni tavë krapi buzë Liqenit të Shkodrës në Shirokë.",
+    "dayAfternoon": "Vizitoni Muzeun Kombëtar të Fotografisë Marubi dhe ecni me biçikletë në qendrën këmbësore.",
+    "dayEvening": "Shikoni perëndimin e diellit mbi liqen nga shëtitorja e Shirokës.",
+    "foods": ["Tavë krapi", "Peshk liqeni", "Byrek", "Ngjalë", "Ëmbëlsira tradicionale"],
+    "attractions": [
+      { "name": "Kalaja e Rozafës", "description": "Kala legjendare në kodër me pamje mbi liqen dhe lumenj." },
+      { "name": "Muzeu Marubi", "description": "Muzeu kombëtar i fotografisë, me imazhe që nga viti 1858." },
+      { "name": "Rruga Kolë Idromeno", "description": "Zemra këmbësore dhe shumëngjyrëshe e qytetit." },
+      { "name": "Liqeni i Shkodrës", "description": "Liqeni më i madh i Ballkanit, i ndarë me Malin e Zi." },
+      { "name": "Ura e Mesit", "description": "Një urë elegante osmane prej guri e shekullit XVIII, pak jashtë qytetit." }
+    ]
+  },
+  "korce": {
+    "tagline": "Qyteti i Serenatave",
+    "region": "Juglindje",
+    "summary": "Një qytet elegant në një rrafshnaltë të lartë, me bulevarde, muze dhe muzikë, i njohur si 'Parisi i vogël' i Shqipërisë.",
+    "history": "Korça u rrit si qendër tregtie, arsimi dhe kulture. Shkolla e parë në gjuhën shqipe u hap këtu në vitin 1887 dhe sot ndërtesa është Muzeu Kombëtar i Arsimit.",
+    "culture": "Korça është e famshme për serenatat (këngë romantike që këndohen në rrugë) dhe për Birrën Korça, festivali i së cilës mbush qytetin çdo gusht. Pazari i Vjetër i restauruar është vendi për shëtitje mbrëmjeje dhe darka të gjata.",
+    "bestTime": "Gjatë gjithë vitit: plot jetë në verë, magjike në dimër kur bora mbulon malet përreth.",
+    "dayMorning": "Vizitoni Muzeun Kombëtar të Artit Mesjetar dhe koleksionin e tij të ikonave.",
+    "dayLunch": "Hani lakror (pite tradicionale) në Pazarin e Vjetër.",
+    "dayAfternoon": "Ecni në bulevardin këmbësor deri te Katedralja e Ringjalljes.",
+    "dayEvening": "Shijoni serenata live dhe një birrë vendi në pazar.",
+    "foods": ["Lakror", "Kërnacka", "Pispili", "Petulla", "Birra Korça"],
+    "attractions": [
+      { "name": "Pazari i Vjetër", "description": "Një treg i restauruar bukur, plot restorante dhe muzikë." },
+      { "name": "Muzeu i Artit Mesjetar", "description": "Një nga koleksionet më të mira të ikonave në Ballkan." },
+      { "name": "Katedralja e Ringjalljes", "description": "Katedralja e madhe ortodokse e qytetit në bulevardin kryesor." },
+      { "name": "Mësonjëtorja e Parë Shqipe", "description": "Ndërtesa e vitit 1887 e shkollës së parë në gjuhën shqipe." },
+      { "name": "Voskopoja", "description": "Fshat malor aty pranë me kisha të pikturuara të shekullit XVIII." }
+    ]
+  },
+  "vlore": {
+    "tagline": "Deti dhe Pavarësia",
+    "region": "Bregdet",
+    "summary": "Qyteti ku lindi Shqipëria, aty ku Adriatiku takon Jonin.",
+    "history": "Më 28 nëntor 1912, Ismail Qemali ngriti flamurin kombëtar në Vlorë dhe shpalli pavarësinë e Shqipërisë. Qyteti e feston ende këtë ditë si ditëlindjen e kombit, dhe Monumenti i Pavarësisë qëndron në Sheshin e Flamurit.",
+    "culture": "Jeta në Vlorë sillet rreth detit. Në verë, Lungomare mbushet me familje, muzikë dhe njerëz që shëtisin deri në mesnatë. Gadishulli i Karaburunit dhe ishulli i Sazanit formojnë parkun e parë detar të Shqipërisë.",
+    "bestTime": "Maj deri në tetor për not; qershori dhe shtatori janë më pak të mbushur.",
+    "dayMorning": "Vizitoni Monumentin e Pavarësisë dhe Muzeun e Pavarësisë.",
+    "dayLunch": "Hani peshk të freskët në skarë buzë detit.",
+    "dayAfternoon": "Shkoni te Manastiri i Zvërnecit në ishullin e vogël në Lagunën e Nartës.",
+    "dayEvening": "Bashkohuni me xhiron e mbrëmjes në Lungomare.",
+    "foods": ["Fruta deti të freskëta", "Peshk në skarë", "Midhje", "Ullinj", "Byrek"],
+    "attractions": [
+      { "name": "Sheshi i Flamurit dhe Monumenti i Pavarësisë", "description": "Aty ku Shqipëria shpalli pavarësinë në vitin 1912." },
+      { "name": "Lungomare", "description": "Një shëtitore e gjatë buzë detit, vendtakimi i preferuar i qytetit." },
+      { "name": "Xhamia e Muradies", "description": "Xhami e shekullit XVI, që i atribuohet arkitektit të madh Sinan." },
+      { "name": "Manastiri i Zvërnecit", "description": "Manastir bizantin në një ishull, ku arrihet me një urë druri." },
+      { "name": "Laguna e Nartës", "description": "Një zonë ligatinore ku mund të shihni flamingo." },
+      { "name": "Kalaja e Kaninës", "description": "Rrënoja kalaje në kodër me pamje mbi gjithë gjirin." }
+    ]
+  },
+  "sarande": {
+    "tagline": "Bluja e Jonit",
+    "region": "Bregdet",
+    "summary": "Një qytet me diell buzë Detit Jon, me Korfuzin në horizont dhe rrënoja antike aty pranë.",
+    "history": "Emri i qytetit vjen nga Manastiri i Dyzet Shenjtorëve (Agioi Saranta). Pak më në jug ndodhet Butrinti, një qytet antik i banuar që nga parahistoria dhe më vonë nën grekët, romakët, bizantinët dhe venedikasit. Që nga viti 1992 është pjesë e Trashëgimisë Botërore të UNESCO-s.",
+    "culture": "Jeta e verës zhvillohet jashtë: shëtitje në shëtitore, udhëtime me varkë drejt plazheve të fshehura dhe darka me peshk të freskët buzë ujit.",
+    "bestTime": "Fundi i majit, qershori dhe shtatori: det i ngrohtë dhe më pak turistë.",
+    "dayMorning": "Eksploroni qytetin antik të Butrintit.",
+    "dayLunch": "Provoni midhjet e Butrintit në Ksamil.",
+    "dayAfternoon": "Notoni në plazhet e Ksamilit dhe ishujt e tij të vegjël.",
+    "dayEvening": "Shikoni perëndimin e diellit nga Kalaja e Lëkurësit mbi qytet.",
+    "foods": ["Midhje Butrinti", "Peshk në skarë", "Sallatë greke", "Pasta me fruta deti", "Vaj ulliri"],
+    "attractions": [
+      { "name": "Parku Kombëtar i Butrintit", "description": "Teatër antik, tempuj dhe mure në një peizazh lagune." },
+      { "name": "Ksamili", "description": "Plazhe të bardha dhe ujë i kaltër me ishuj të vegjël." },
+      { "name": "Syri i Kaltër", "description": "Një burim natyror i thellë dhe intensivisht blu në mes të pyllit." },
+      { "name": "Kalaja e Lëkurësit", "description": "Kala mbi qytet me pamjen më të bukur të perëndimit." },
+      { "name": "Shëtitorja e Sarandës", "description": "Bregdeti me palma në zemër të qytetit." }
+    ]
+  },
+  "kruje": {
+    "tagline": "Toka e Skënderbeut",
+    "region": "Qendër",
+    "summary": "Një qytet malor me një kala legjendare, një pazar me kalldrëm dhe pamje deri në det.",
+    "history": "Në shekullin XV, Kruja ishte kështjella e Gjergj Kastriotit Skënderbeut, heroit kombëtar të Shqipërisë. Forcat e tij e mbrojtën kalanë nga tre rrethime të mëdha osmane (1450, 1466 dhe 1467). Ai i rezistoi Perandorisë Osmane për rreth 25 vjet dhe mbetet simbol i lirisë shqiptare.",
+    "culture": "Pazari i Vjetër mban gjallë zejet tradicionale: qilima të punuar me dorë, shajak, argjend, punime druri dhe antika. Është vendi më i mirë në Shqipëri për suvenire autentike.",
+    "bestTime": "Pranverë dhe vjeshtë; është një udhëtim i lehtë njëditor nga Tirana gjatë gjithë vitit.",
+    "dayMorning": "Ecni nëpër Pazarin e Vjetër dhe shihni dyqanet e zejtarëve.",
+    "dayLunch": "Hani mish tradicional në skarë me pamje mbi fushë.",
+    "dayAfternoon": "Vizitoni Muzeun Skënderbej dhe Muzeun Etnografik brenda kalasë.",
+    "dayEvening": "Shikoni perëndimin e diellit mbi bregdet nga muret e kalasë.",
+    "foods": ["Byrek", "Qofte", "Qengj në skarë", "Djathëra vendi", "Çaj mali"],
+    "attractions": [
+      { "name": "Kalaja e Krujës", "description": "Kështjella e Skënderbeut, lart mbi fushë." },
+      { "name": "Muzeu Skënderbej", "description": "Historia e heroit kombëtar në një ndërtesë në formë kalaje." },
+      { "name": "Muzeu Etnografik", "description": "Një shtëpi e ruajtur e shekullit XVIII që tregon jetën tradicionale." },
+      { "name": "Pazari i Vjetër", "description": "Një rrugë me kalldrëm plot punishte dhe zeje të punuara me dorë." },
+      { "name": "Teqeja e Dollmasë", "description": "Një teqe e vogël bektashiane brenda mureve të kalasë." }
+    ]
+  }
+}

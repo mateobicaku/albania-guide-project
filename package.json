@@ -1,0 +1,16 @@
+{
+  "name": "albania-guide",
+  "version": "1.0.0",
+  "description": "AlbaniaGuide, a city guide to Albania (React + Node.js + SQLite)",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client --include=dev && npm run build",
+    "build": "npm run build --prefix client",
+    "start": "node --no-warnings server/server.js",
+    "dev:server": "node --no-warnings --watch server/server.js",
+    "dev:client": "npm run dev --prefix client",
+    "reset-db": "node -e \"require('fs').rmSync('server/data',{recursive:true,force:true})\""
+  }
+}

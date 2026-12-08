@@ -1,0 +1,166 @@
+{
+  "tirana": {
+    "tagline": "La capital",
+    "region": "Centro",
+    "summary": "La capital y la ciudad más grande de Albania, con fachadas de colores, plazas animadas, un café en cada esquina y una montaña a la puerta de casa.",
+    "history": "Fundada en 1614 por Sulejman Pasha Bargjini, Tirana fue una pequeña ciudad otomana hasta 1920, cuando el Congreso de Lushnjë la eligió como capital. Creció rápidamente durante el siglo XX y, desde los años noventa, ha convertido sus bloques grises de la época comunista en una de las ciudades más coloridas de Europa.",
+    "culture": "Tirana vive del café. Las mañanas empiezan en las cafeterías y las noches siguen en los bares y restaurantes del Blloku. Antes era un barrio cerrado para la élite comunista; hoy es la zona más animada de la ciudad. El arte contemporáneo, los festivales y la vida en la calle la convierten en el corazón enérgico del país.",
+    "bestTime": "De abril a junio y de septiembre a octubre: cálido, soleado y perfecto para recorrerla a pie.",
+    "dayMorning": "Empieza en la Plaza Skanderbeg, visita la Mezquita de Et'hem Bey y sube a la Torre del Reloj.",
+    "dayLunch": "Come platos tradicionales en Pazari i Ri, el Nuevo Bazar renovado.",
+    "dayAfternoon": "Baja al búnker Bunk'Art 2 y después toma el teleférico Dajti Ekspres para ver la ciudad desde arriba.",
+    "dayEvening": "Pasea alrededor del lago del Gran Parque y termina con una cena en el Blloku.",
+    "foods": ["Byrek", "Tavë kosi", "Fërgesë", "Qofte", "Trileçe"],
+    "attractions": [
+      { "name": "Plaza Skanderbeg", "description": "La enorme plaza central, rodeada de museos, la Ópera y la estatua del héroe nacional." },
+      { "name": "Mezquita de Et'hem Bey", "description": "Una mezquita construida entre 1789 y 1823, famosa por sus frescos." },
+      { "name": "Bunk'Art 2", "description": "Un búnker de la Guerra Fría convertido en museo sobre la policía secreta comunista." },
+      { "name": "Pazari i Ri", "description": "El colorido Nuevo Bazar, con productos frescos, cafés y restaurantes." },
+      { "name": "Pirámide de Tirana", "description": "Un antiguo monumento comunista convertido en centro tecnológico juvenil al que se puede subir." },
+      { "name": "Blloku", "description": "Antes prohibido para los ciudadanos comunes, hoy lleno de bares y cafés." },
+      { "name": "Monte Dajti", "description": "Se llega en teleférico; tiene senderos en el bosque y vistas panorámicas." }
+    ]
+  },
+  "berat": {
+    "tagline": "La ciudad de las mil ventanas",
+    "region": "Centro",
+    "summary": "Casas otomanas blancas escalonadas en la colina junto al río Osum, con ventanas que miran al valle como mil ojos.",
+    "history": "Berat está habitada desde hace más de 2400 años. Su castillo es uno de los pocos del mundo donde la gente todavía vive dentro de las murallas. Iglesias bizantinas y mezquitas otomanas conviven una al lado de la otra, y en 2008 el centro histórico fue declarado Patrimonio de la Humanidad por la UNESCO.",
+    "culture": "Los barrios de Mangalem y Gorica se miran a ambos lados del río, unidos por un antiguo puente. Aquí la vida es tranquila: los vecinos charlan en la puerta y muchas familias siguen viviendo en casas heredadas de generación en generación.",
+    "bestTime": "Primavera y otoño, cuando las colinas están verdes y las calles empedradas son frescas para subir.",
+    "dayMorning": "Sube al Castillo de Berat y explora el barrio habitado dentro de las murallas.",
+    "dayLunch": "Prueba comida casera albanesa en un restaurante dentro de una casa tradicional de Mangalem.",
+    "dayAfternoon": "Contempla los iconos del siglo XVI en el Museo Onufri y cruza el Puente de Gorica.",
+    "dayEvening": "Mira cómo se iluminan las ventanas de Mangalem desde el paseo junto al río.",
+    "foods": ["Pulë me përshesh", "Byrek", "Gliko", "Quesos locales", "Vino de Berat"],
+    "attractions": [
+      { "name": "Castillo de Berat (Kalaja)", "description": "Una ciudadela en la colina donde aún vive gente, llena de iglesias y vistas." },
+      { "name": "Mangalem", "description": "El famoso barrio de casas blancas con hileras de ventanas." },
+      { "name": "Gorica", "description": "El barrio más tranquilo, al otro lado del río." },
+      { "name": "Puente de Gorica", "description": "El puente histórico que une los dos barrios antiguos." },
+      { "name": "Museo Onufri", "description": "Iconos de Onufri, el gran pintor del siglo XVI." },
+      { "name": "Cañón del Osum", "description": "Un espectacular cañón fluvial al sureste de la ciudad, ideal para hacer rafting." }
+    ]
+  },
+  "gjirokaster": {
+    "tagline": "La ciudad de piedra",
+    "region": "Sur",
+    "summary": "Calles empinadas y empedradas, tejados de piedra gris y una enorme fortaleza sobre el valle del Drino.",
+    "history": "Gjirokastër creció alrededor de su fortaleza, una de las más grandes de los Balcanes. Sus casas torre de época otomana están tan bien conservadas que la ciudad fue declarada Patrimonio de la Humanidad por la UNESCO en 2005. También es la ciudad natal del escritor Ismail Kadare, que la describió en su novela 'Crónica de la ciudad de piedra'.",
+    "culture": "Aquí todo es de piedra: las calles, los muros y los tejados. El castillo acoge el Festival Nacional de Folclore, donde se reúnen el canto polifónico (también en la lista de la UNESCO) y las danzas tradicionales de todo el país.",
+    "bestTime": "De abril a junio y de septiembre a octubre. Las tardes de verano pueden ser muy calurosas en sus calles empinadas.",
+    "dayMorning": "Explora el Castillo de Gjirokastër y su museo de armas.",
+    "dayLunch": "Prueba el qifqi y otras especialidades locales en el Bazar Antiguo.",
+    "dayAfternoon": "Visita la Casa Skenduli y la Casa Zekate para ver cómo vivían las familias ricas.",
+    "dayEvening": "Baja por el bazar mientras las calles de piedra brillan con la puesta de sol.",
+    "foods": ["Qifqi", "Pasha qofte", "Shapkat", "Byrek", "Gliko"],
+    "attractions": [
+      { "name": "Castillo de Gjirokastër", "description": "Una enorme fortaleza con torre del reloj, túneles y un museo de guerra." },
+      { "name": "Bazar Antiguo", "description": "Calles de piedra con tiendas de artesanía y pequeños restaurantes." },
+      { "name": "Casa Skenduli", "description": "Una casa familiar de época otomana muy bien conservada, que todavía pertenece a la familia Skenduli." },
+      { "name": "Casa Zekate", "description": "Una gran casa torre de tres plantas con vistas al valle." },
+      { "name": "Túnel de la Guerra Fría", "description": "Un búnker secreto de la época comunista excavado bajo la ciudad." }
+    ]
+  },
+  "shkoder": {
+    "tagline": "La puerta de los Alpes",
+    "region": "Norte",
+    "summary": "Una ciudad histórica del norte, entre el lago más grande de los Balcanes y los Alpes albaneses.",
+    "history": "Shkodër es una de las ciudades más antiguas de la región. El Castillo de Rozafa, sobre una colina rocosa, ha visto pasar a ilirios, venecianos y otomanos. Su leyenda cuenta la historia de Rozafa, una mujer emparedada en el castillo para que este se mantuviera en pie para siempre.",
+    "culture": "Shkodër es una ciudad de bicicletas, fotografía y arte. El Museo Marubi guarda el archivo fotográfico más antiguo del país, y la calle peatonal Kolë Idromeno está llena de edificios de colores y cafés.",
+    "bestTime": "De mayo a octubre, sobre todo si quieres seguir hacia Theth o Valbona en los Alpes.",
+    "dayMorning": "Sube al Castillo de Rozafa para ver el lago y los tres ríos.",
+    "dayLunch": "Prueba el tavë krapi (carpa al horno) junto al lago de Shkodër, en Shirokë.",
+    "dayAfternoon": "Visita el Museo de Fotografía Marubi y recorre en bicicleta el centro peatonal.",
+    "dayEvening": "Contempla la puesta de sol sobre el lago desde el paseo de Shirokë.",
+    "foods": ["Tavë krapi", "Pescado de lago", "Byrek", "Anguila (ngjalë)", "Dulces tradicionales"],
+    "attractions": [
+      { "name": "Castillo de Rozafa", "description": "Un castillo legendario en la colina con vistas al lago y a los ríos." },
+      { "name": "Museo Marubi", "description": "El museo nacional de fotografía, con imágenes desde 1858." },
+      { "name": "Calle Kolë Idromeno", "description": "El colorido corazón peatonal de la ciudad." },
+      { "name": "Lago de Shkodër", "description": "El lago más grande de los Balcanes, compartido con Montenegro." },
+      { "name": "Puente de Mes", "description": "Un elegante puente otomano de piedra del siglo XVIII, a las afueras de la ciudad." }
+    ]
+  },
+  "korce": {
+    "tagline": "La ciudad de las serenatas",
+    "region": "Sureste",
+    "summary": "Una elegante ciudad en una alta meseta, con bulevares, museos y música, conocida como el 'pequeño París' de Albania.",
+    "history": "Korçë se convirtió en un centro de comercio, educación y cultura. La primera escuela que enseñaba en lengua albanesa abrió aquí en 1887, y hoy el edificio alberga el Museo Nacional de la Educación.",
+    "culture": "Korçë es famosa por sus serenatas (canciones románticas que se cantan en la calle) y por la cerveza Birra Korça, cuyo festival llena la ciudad cada agosto. Su Bazar Antiguo restaurado es el lugar para pasear por la noche y cenar sin prisa.",
+    "bestTime": "Todo el año: animada en verano y mágica en invierno, cuando la nieve cubre las montañas.",
+    "dayMorning": "Visita el Museo Nacional de Arte Medieval y su colección de iconos.",
+    "dayLunch": "Come lakror (un pastel tradicional) en el Bazar Antiguo.",
+    "dayAfternoon": "Pasea por el bulevar peatonal hasta la Catedral de la Resurrección.",
+    "dayEvening": "Disfruta de serenatas en directo y una cerveza local en el bazar.",
+    "foods": ["Lakror", "Kërnacka", "Pispili", "Petulla", "Birra Korça"],
+    "attractions": [
+      { "name": "Bazar Antiguo", "description": "Un mercado bellamente restaurado, lleno de restaurantes y música." },
+      { "name": "Museo de Arte Medieval", "description": "Una de las mejores colecciones de iconos de los Balcanes." },
+      { "name": "Catedral de la Resurrección", "description": "La gran catedral ortodoxa de la ciudad, en el bulevar principal." },
+      { "name": "Primera Escuela Albanesa", "description": "El edificio de 1887 de la primera escuela en lengua albanesa." },
+      { "name": "Voskopojë", "description": "Un pueblo de montaña cercano con iglesias pintadas del siglo XVIII." }
+    ]
+  },
+  "vlore": {
+    "tagline": "Mar e independencia",
+    "region": "Costa",
+    "summary": "La ciudad donde nació Albania, donde el Adriático se encuentra con el mar Jónico.",
+    "history": "El 28 de noviembre de 1912, Ismail Qemali izó la bandera nacional en Vlorë y declaró la independencia de Albania. La ciudad sigue celebrando ese día como el cumpleaños de la nación, y el Monumento a la Independencia se alza en la Plaza de la Bandera.",
+    "culture": "La vida en Vlorë gira en torno al mar. En verano, el paseo marítimo Lungomare se llena de familias, música y gente que pasea hasta medianoche. La península de Karaburun y la isla de Sazan forman el primer parque marino de Albania.",
+    "bestTime": "De mayo a octubre para bañarse; junio y septiembre tienen menos gente.",
+    "dayMorning": "Visita el Monumento a la Independencia y el Museo de la Independencia.",
+    "dayLunch": "Come pescado fresco a la parrilla junto a la costa.",
+    "dayAfternoon": "Ve al Monasterio de Zvërnec, en su pequeña isla de la laguna de Narta.",
+    "dayEvening": "Únete al paseo nocturno por el Lungomare.",
+    "foods": ["Marisco fresco", "Pescado a la parrilla", "Mejillones", "Aceitunas", "Byrek"],
+    "attractions": [
+      { "name": "Plaza de la Bandera y Monumento a la Independencia", "description": "Donde Albania declaró su independencia en 1912." },
+      { "name": "Lungomare", "description": "Un largo paseo marítimo, el lugar de encuentro favorito de la ciudad." },
+      { "name": "Mezquita Muradie", "description": "Una mezquita del siglo XVI atribuida al gran arquitecto Sinan." },
+      { "name": "Monasterio de Zvërnec", "description": "Un monasterio bizantino en una isla a la que se llega por un puente de madera." },
+      { "name": "Laguna de Narta", "description": "Un humedal donde se pueden ver flamencos." },
+      { "name": "Castillo de Kaninë", "description": "Ruinas de un castillo en una colina con vistas a toda la bahía." }
+    ]
+  },
+  "sarande": {
+    "tagline": "Azul Jónico",
+    "region": "Costa",
+    "summary": "Una soleada ciudad costera junto al mar Jónico, con Corfú en el horizonte y ruinas antiguas muy cerca.",
+    "history": "El nombre de la ciudad viene del Monasterio de los Cuarenta Santos (Agioi Saranta). Un poco más al sur se encuentra Butrint, una ciudad antigua habitada desde la prehistoria y gobernada después por griegos, romanos, bizantinos y venecianos. Es Patrimonio de la Humanidad de la UNESCO desde 1992.",
+    "culture": "La vida en verano transcurre al aire libre: paseos por el malecón, excursiones en barco a playas escondidas y cenas con marisco fresco junto al agua.",
+    "bestTime": "Finales de mayo, junio y septiembre: el mar está cálido y hay menos gente.",
+    "dayMorning": "Explora la ciudad antigua de Butrint.",
+    "dayLunch": "Prueba los mejillones de Butrint en Ksamil.",
+    "dayAfternoon": "Báñate en las playas de Ksamil y sus pequeñas islas.",
+    "dayEvening": "Contempla la puesta de sol desde el Castillo de Lëkurësi, sobre la ciudad.",
+    "foods": ["Mejillones de Butrint", "Pescado a la parrilla", "Ensalada griega", "Pasta con marisco", "Aceite de oliva"],
+    "attractions": [
+      { "name": "Parque Nacional de Butrint", "description": "Teatro antiguo, templos y murallas en un paisaje de laguna." },
+      { "name": "Ksamil", "description": "Playas blancas y agua turquesa con pequeñas islas." },
+      { "name": "Ojo Azul (Syri i Kaltër)", "description": "Un manantial natural profundo de un azul intenso en medio del bosque." },
+      { "name": "Castillo de Lëkurësi", "description": "Un castillo sobre la ciudad con la mejor vista del atardecer." },
+      { "name": "Paseo marítimo de Sarandë", "description": "El paseo con palmeras en el corazón de la ciudad." }
+    ]
+  },
+  "kruje": {
+    "tagline": "La tierra de Skanderbeg",
+    "region": "Centro",
+    "summary": "Un pueblo de montaña con un castillo legendario, un bazar empedrado y vistas hasta el mar.",
+    "history": "En el siglo XV, Krujë fue la fortaleza de Gjergj Kastrioti Skanderbeg, el héroe nacional de Albania. Sus tropas defendieron el castillo de tres grandes asedios otomanos (1450, 1466 y 1467). Resistió a los otomanos durante unos 25 años y sigue siendo un símbolo de la libertad albanesa.",
+    "culture": "El Bazar Antiguo mantiene viva la artesanía tradicional: alfombras hechas a mano, fieltro, plata, tallas de madera y antigüedades. Es el mejor lugar de Albania para encontrar recuerdos auténticos.",
+    "bestTime": "Primavera y otoño; es una excursión fácil de un día desde Tirana durante todo el año.",
+    "dayMorning": "Pasea por el Bazar Antiguo y curiosea en las tiendas de artesanía.",
+    "dayLunch": "Come carne tradicional a la parrilla con vistas a la llanura.",
+    "dayAfternoon": "Visita el Museo Skanderbeg y el Museo Etnográfico dentro del castillo.",
+    "dayEvening": "Mira la puesta de sol sobre la costa desde las murallas del castillo.",
+    "foods": ["Byrek", "Qofte", "Cordero a la parrilla", "Quesos locales", "Té de montaña"],
+    "attractions": [
+      { "name": "Castillo de Krujë", "description": "La fortaleza de Skanderbeg, en lo alto sobre la llanura." },
+      { "name": "Museo Skanderbeg", "description": "La historia del héroe nacional en un edificio con forma de castillo." },
+      { "name": "Museo Etnográfico", "description": "Una casa del siglo XVIII conservada que muestra la vida tradicional." },
+      { "name": "Bazar Antiguo", "description": "Una calle empedrada llena de talleres y artesanía hecha a mano." },
+      { "name": "Teqe de Dollma", "description": "Un pequeño santuario bektashi dentro de las murallas del castillo." }
+    ]
+  }
+}
